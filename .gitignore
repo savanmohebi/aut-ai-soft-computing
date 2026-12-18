@@ -1,0 +1,15 @@
+# Only coursework belongs in this repository.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/HW0[1-5] - */
+/HW0[1-5] - */*
+!/HW0[1-5] - */Code.ipynb
+!/HW0[1-5] - */Report.pdf
+!/HW0[1-5] - */Assignment.pdf
+!/HW01 - Using Libraries/building_energy_audit.csv
+!/HW02 - Data Preprocessing/corridor7_traffic.csv
+!/HW03 - Regression/building_construction_cost.xlsx
+!/HW04 - Classification with Decision Trees and SVM/PaveCare.csv
+!/HW05 - ANN and Random Forest/ColDamage.csv
