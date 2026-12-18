@@ -37,7 +37,3 @@ python -m jupyter lab
 ```
 
 Open the chosen assignment folder in JupyterLab and select `Code.ipynb`. Use **Restart Kernel and Run All Cells**. Keep the CSV or Excel workbook beside the notebook with its original filename. HW02 writes generated figures and tables to its local `outputs/` folder. Benchmark timings vary by machine.
-
-## Course materials
-
-The assignment briefs and datasets are included for coursework. The reports credit the group members. Keep the repository private while the files contain student identifiers.
